@@ -1,0 +1,23 @@
+# .gitignore — files Git should ignore
+# Think of this like a "do not photograph" list
+
+# node_modules is a folder full of downloaded libraries
+# It can be HUGE (100,000+ files) so we never save it to GitHub
+node_modules/
+
+# .env files contain secret passwords — NEVER put these on GitHub!
+.env
+.env.local
+.env.development
+.env.production
+
+# Next.js build output (auto-generated, don't need to save)
+.next/
+out/
+
+# Operating system files we don't need
+.DS_Store
+Thumbs.db
+
+# Editor settings (optional — you can include these if you want)
+.vscode/settings.json
